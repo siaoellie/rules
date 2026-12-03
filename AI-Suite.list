@@ -16,6 +16,9 @@ host, production-copilot-host-westus.webpubsub.azure.com, AI Suite
 host, production-copilot-host-westus3.webpubsub.azure.com, AI Suite
 host, production-copilot-host.webpubsub.azure.com, AI Suite
 host-suffix, ct.sendgrid.net, AI Suite
+host-suffix, sora.com, AI Suite
+host-suffix, grok.com, AI Suite
+host-suffix, openaimerge.com, AI Suite
 host-suffix, intercom.io, AI Suite
 host-suffix, intercomcdn.com, AI Suite
 host, jnn-pa.googleapis.com, AI Suite
