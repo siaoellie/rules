@@ -115,6 +115,9 @@ host, wallet.cdn-apple.com, DIRECT
 host, weather-map2.apple.com, DIRECT
 host, weatherkit.apple.com, DIRECT
 host, xp.apple.com, DIRECT
+host, developer.apple.com, Outside
+host, idmsac.apple.com, Outside
+host, account.apple.com, Outside
 host, digitalassets-taa.cdn-apple.com, Outside
 host, rtlimages.apple.com, Outside
 host, carrierbundle.itunes.apple.com, Outside
