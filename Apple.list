@@ -1,3 +1,4 @@
+host, mvod.itunes.apple.com, DIRECT
 host, beta.apple.com, DIRECT
 host, init-kt.apple.com, DIRECT
 host, ml.cdn-apple.com, DIRECT
