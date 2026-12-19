@@ -1,5 +1,4 @@
-host-suffix, chatgpt.livekit.cloud, AI Suite
-host-suffix, turn.livekit.cloud, AI Suite
+host-suffix, livekit.cloud, AI Suite
 host, challenges.cloudflare.com, AI Suite
 host, cdn.workos.com, AI Suite
 host, forwarder.workos.com, AI Suite
