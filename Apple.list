@@ -116,6 +116,7 @@ host, wallet.cdn-apple.com, DIRECT
 host, weather-map2.apple.com, DIRECT
 host, weatherkit.apple.com, DIRECT
 host, xp.apple.com, DIRECT
+host, api.devicecheck.apple.com, Outside
 host, client-analytics-ingress.apay.apple.com, Outside
 host, developer.apple.com, Outside
 host, idmsac.apple.com, Outside
