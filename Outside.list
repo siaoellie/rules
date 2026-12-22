@@ -1,3 +1,14 @@
+host, fetch.mivarquen.xyz, Outside
+host-suffix, zimperium.com, Outside
+host-suffix, target.com, Outside
+host-suffix, targetimg1.com, Outside
+host-suffix, zeronaught.com, Outside
+host-suffix, doubleverify.com, Outside
+host-suffix, dv.tech, Outside
+host-suffix, medallia.com, Outside
+host-suffix, curalate.com, Outside
+host-suffix, intentiq.com, Outside
+host-suffix, blismedia.com, Outside
 host-suffix, lr-ingest.io, Outside
 host-suffix, a-mo.net, Outside
 host-suffix, delivrfy.cloud, Outside
