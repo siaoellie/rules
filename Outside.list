@@ -1,3 +1,14 @@
+host-suffix, hs-sites.com, Outside
+host-suffix, hs-scripts.com, Outside
+host-suffix, hs-analytics.net, Outside
+host-suffix, hs-banner.com, Outside
+host-suffix, hsforms.com, Outside
+host-suffix, hsappstatic.net, Outside
+host-suffix, hubspot.com, Outside
+host-suffix, hubspotusercontent-na1.net, Outside
+host-suffix, usemessages.com, Outside
+host-suffix, typekit.net, Outside
+host-suffix, cloudfunctions.net, Outside
 host-suffix, eu-1-id5-sync.com, Outside
 host-suffix, patagonia.com, Outside
 host-suffix, patagonia.com.hk, Outside
