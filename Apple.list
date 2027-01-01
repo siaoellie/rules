@@ -116,6 +116,7 @@ host, wallet.cdn-apple.com, DIRECT
 host, weather-map2.apple.com, DIRECT
 host, weatherkit.apple.com, DIRECT
 host, xp.apple.com, DIRECT
+host, pay-static.cdn-apple.com, Outside
 host, idmsa.apple.com, Outside
 host, secure9.store.apple.com, Outside
 host, email.images.apple.com, Outside
